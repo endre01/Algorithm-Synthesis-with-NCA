@@ -1,0 +1,23 @@
+# learning rate
+initial_lr_scale : 0.01 
+reference_width : 48.0 
+lr_decay_factor : 0.7
+min_lr_floor : 1e-6
+
+# optimizer arguments
+beta1 : 0.9
+beta2 : 0.999 
+eps : 1e-8
+clip_gradients : true
+clip_multiplier : 1.2 
+clip_epsilon : 1e-4
+
+# beta2
+beta2_min_rate : 5e-4
+beta2_init_rate : 0.01
+beta2_decay : 0.5
+beta2_decay_steps : 2000 
+
+# training
+grad_noise_scale : 1e-4
+sat_eps : 1e-20

@@ -1,0 +1,12 @@
+defaults:
+  - model: cgru
+  - optim: default
+  - data: default
+  - train: train_custom_curriculum
+  - eval: default
+  - hydra: default
+  - _self_
+
+
+paths:
+  checkpoint_dir: checkpoints

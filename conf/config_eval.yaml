@@ -1,0 +1,7 @@
+defaults:
+  - model: default
+  - optim: default
+  - data: eval
+  - hydra: null
+  - eval: default
+  - _self_

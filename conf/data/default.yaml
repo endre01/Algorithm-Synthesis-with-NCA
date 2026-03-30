@@ -1,0 +1,36 @@
+#loading data
+generate_new : true
+path : null
+
+
+#general params
+task : add 
+base : 2 
+num_pairs : 64
+max_digits : 15
+merge_groups : true
+
+
+#grid
+grid : 2dHristo
+out_to_grid : false
+num_central_rows : 3
+
+
+#paddings
+h_pad_name : linear
+h_pad_args :
+  scale : 1
+  offset : ${model.kernel_size}
+
+w_pad_name : linear
+w_pad_args :
+  scale : 1
+  offset : ${model.kernel_size}
+
+#embedder
+embedding : one-hot
+embed_dim : 16
+
+
+

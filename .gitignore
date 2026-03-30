@@ -1,0 +1,12 @@
+.vscode/
+DNGPU/older_versions/
+DNGPU/__pycache__/
+outputs/
+*.txt
+export_requirements.py
+export_dir_structure.py
+cluster-setup/
+*.pt
+local_helpers/
+__pycache__/
+test.py

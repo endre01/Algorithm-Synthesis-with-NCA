@@ -1,0 +1,9 @@
+# task
+task : bmul
+
+# data
+data_size : 10000
+test_data_size : 1024
+n_input : 13
+n_output : 3
+bins : [8, 12, 16, 20, 25, 28, 31, 36, 41]

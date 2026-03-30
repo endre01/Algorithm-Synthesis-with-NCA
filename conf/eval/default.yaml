@@ -1,0 +1,14 @@
+# for use in training script
+eval_model : true
+
+# data generation for eval
+num_pairs : 16
+max_digits : 200
+min_digits : 1
+merge_groups : true
+
+# eval 
+return_symbol_errors : true
+
+# experiment 
+print : true

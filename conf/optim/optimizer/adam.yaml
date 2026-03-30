@@ -1,0 +1,6 @@
+# @package optim
+optimizer: adam
+optimizer_args:
+  lr: 0.01
+  weight_decay: 0.0
+  name:

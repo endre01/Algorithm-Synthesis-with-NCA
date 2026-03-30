@@ -1,0 +1,5 @@
+n_hidden : 96
+
+dropout_keep_prob : 0.9
+saturation_limit : 0.9 
+saturation_weight : 1e-3

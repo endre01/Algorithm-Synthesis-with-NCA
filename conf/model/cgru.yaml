@@ -1,0 +1,33 @@
+# hidden layers
+hidden_channels : 16
+hidden_layers : 2
+hidden_layer_type : mha
+
+
+hidden_layer_args : 
+  diagonal_gates: true
+  sigmoid_cond: hard
+  tanh_cond: hard
+
+kernel_size : 3 
+bias : true 
+
+in_out_kernel_size : 3
+in_activation : relu
+out_activation : null
+
+dropout_enabled : false
+dropout_prob : 0.1
+
+recurrent_steps_func : linear
+recurrent_steps_args : 
+  scale : 2
+  offset : 0
+
+normalize_recurrent_state : false
+
+
+# Loss and Readout layer
+loss : cross_entropy
+
+readout : true

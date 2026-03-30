@@ -1,0 +1,5 @@
+# @package optim
+scheduler: cosine
+scheduler_args:
+  T_max: 10000
+  eta_min: 5e-4

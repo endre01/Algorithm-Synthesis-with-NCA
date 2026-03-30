@@ -1,0 +1,4 @@
+# @package optim
+scheduler: cosine_warmup
+scheduler_args:
+  warmup_steps: 1500

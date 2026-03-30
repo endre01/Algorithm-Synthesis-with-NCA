@@ -1,0 +1,5 @@
+# @package optim
+optimizer: adamw
+optimizer_args:
+  lr: 0.005
+  weight_decay: 0.0

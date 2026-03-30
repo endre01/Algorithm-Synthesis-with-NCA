@@ -1,0 +1,23 @@
+log_wandb : false
+log_time : true
+log_time_interval : 100
+save_model : true
+
+device : cuda
+epochs : 500
+batch_size : 256
+num_workers : 0
+
+clip_grads : true
+scheduler_enabled : true
+curriculum_enabled : true
+
+curriculum_type : custom
+
+curriculum:
+  eval_epoch_interval : 50
+  threshold : 1.0
+  max_level_iters : 10000
+  max_iters : 50000
+  min_level : 1
+

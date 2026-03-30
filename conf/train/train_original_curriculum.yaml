@@ -1,0 +1,23 @@
+log_wandb : false
+log_time : true
+log_time_interval : 100
+save_model : true
+
+device : cuda
+epochs : 500
+batch_size : 256
+num_workers : 0
+
+clip_grads : true
+scheduler_enabled : true
+curriculum_enabled : true
+
+curriculum_type : original
+
+curriculum:
+  threshold : 1.0 
+  random_sample_prob : 0.2
+  sample_accuracy : true
+  eval_epochs_interval : 100
+
+ 

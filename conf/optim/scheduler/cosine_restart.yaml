@@ -1,0 +1,6 @@
+# @package optim
+scheduler: cosine_restart
+scheduler_args:
+  T_0: 20
+  T_mult: 2
+  eta_min: 0.0

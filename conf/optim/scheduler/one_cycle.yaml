@@ -1,0 +1,5 @@
+# @package optim
+scheduler: onecycle
+scheduler_args:
+  max_lr: 0.001
+  total_steps: 40000

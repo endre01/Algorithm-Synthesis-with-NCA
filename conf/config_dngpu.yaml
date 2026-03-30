@@ -1,0 +1,9 @@
+defaults:
+  - model: dngpu
+  - optimizer: adamax_tf
+  - data: dngpu
+  - train: dngpu
+  - hydra: default
+  - _self_
+
+

@@ -1,0 +1,9 @@
+# iterations
+training_iters : 20000 
+display_step : 200 
+batch_size : 32
+
+# device
+device : cpu
+
+
